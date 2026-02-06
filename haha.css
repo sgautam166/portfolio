@@ -1,0 +1,26 @@
+body {
+    
+
+    word-spacing: 5px;
+    text-indent: 25px;
+}
+img {
+    width: 150px;
+    height: 150px;
+    border-radius: 100px;   
+    display: block;
+}
+.Personal {
+    margin: 25px auto 25px auto;
+    width: 450px;
+    display: flex;
+    border: 2px solid black;
+    padding-top: 15px;
+    padding-left: 15px;
+    font-family:Brush Script MT cursive;
+}
+.Personal1 {
+    margin-left: 8px;
+    text-align: justify;
+   
+}
